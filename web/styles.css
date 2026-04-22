@@ -1,0 +1,70 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.topbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+#status {
+  color: #555;
+  margin-left: 8px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  height: calc(100% - 52px);
+}
+
+#map {
+  height: 100%;
+}
+
+.panel {
+  border-left: 1px solid #ddd;
+  padding: 12px;
+  overflow-y: auto;
+}
+
+.panel label {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.panel input[type="number"],
+.panel input[type="color"],
+.panel input[type="range"] {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.point-list {
+  margin-top: 8px;
+  max-height: 35vh;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+}
+
+.point-item {
+  padding: 6px 8px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.point-item:hover {
+  background: #f7f7f7;
+}
+
+.point-item.active {
+  background: #e9f2ff;
+  font-weight: bold;
+}

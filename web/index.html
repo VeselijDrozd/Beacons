@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KML Zone Editor</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <input id="fileInput" type="file" accept=".kml" />
+    <button id="loadBtn">Загрузить KML</button>
+    <button id="saveBtn" disabled>Сохранить</button>
+    <button id="downloadBtn" disabled>Скачать KML</button>
+    <span id="status">Откройте KML файл</span>
+  </div>
+
+  <div class="layout">
+    <div id="map"></div>
+    <aside class="panel">
+      <h3>Активная точка</h3>
+      <div id="activeName">-</div>
+
+      <label>Азимут</label>
+      <input id="azimuth" type="range" min="0" max="359" value="0" />
+      <input id="azimuthNum" type="number" min="0" max="359" value="0" />
+
+      <label>Вперед (м)</label>
+      <input id="forward" type="number" min="1" value="30" />
+
+      <label>Назад (м)</label>
+      <input id="backward" type="number" min="1" value="5" />
+
+      <label>Влево/вправо (м)</label>
+      <input id="side" type="number" min="1" value="20" />
+
+      <label>Цвет зоны</label>
+      <input id="color" type="color" value="#ff0000" />
+
+      <h4>Точки</h4>
+      <div id="pointList" class="point-list"></div>
+    </aside>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
