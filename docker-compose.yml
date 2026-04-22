@@ -2,7 +2,7 @@ services:
   kml-web-editor:
     build: .
     ports:
-      - "8000:8000"
+      - "59100:59100"
     volumes:
       - ./data:/app/data
     restart: unless-stopped

@@ -7,16 +7,16 @@
 1. Установите зависимости:
    - `python -m pip install -r requirements.txt`
 2. Запустите сервер:
-   - `uvicorn app.main:app --reload`
+   - `uvicorn app.main:app --reload --port 59100`
 3. Откройте:
-   - [http://localhost:8000](http://localhost:8000)
+   - [http://localhost:59100](http://localhost:59100)
 
 ## Docker запуск
 
 1. Сборка и старт:
    - `docker compose up --build -d`
 2. Откройте:
-   - [http://localhost:8000](http://localhost:8000)
+   - [http://localhost:59100](http://localhost:59100)
 
 Папка `./data` на хосте пробрасывается в контейнер (`/app/data`) и содержит загруженные/сохраненные KML.
 
